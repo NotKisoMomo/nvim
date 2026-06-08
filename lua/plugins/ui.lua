@@ -21,7 +21,13 @@ return {
               },
               { win = "list", border = "single" },
             },
-            { win = "preview", border = "single", title = " Preview ", title_pos = "center", width = 0.5 },
+            {
+              win = "preview",
+              border = "single",
+              title = " Preview ",
+              title_pos = "center",
+              width = 0.5,
+            },
           },
         },
       },
@@ -44,6 +50,18 @@ return {
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀]],
           keys = {
             { icon = " ", key = "n", desc = "New", action = ":ene | startinsert" },
+            {
+              icon = " ",
+              key = "r",
+              desc = "Recent",
+              action = ":lua Snacks.dashboard.pick('oldfiles')",
+            },
+            {
+              icon = " ",
+              key = "g",
+              desc = "Grep",
+              action = ":lua Snacks.dashboard.pick('live_grep')",
+            },
             { icon = " ", key = "q", desc = "Quit", action = ":qa" },
           },
         },
